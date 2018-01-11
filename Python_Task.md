@@ -14,4 +14,4 @@
 [[https://github.com/gshkr123/Python_Task/blob/master/Documentation/Credit_Statements_JSON_Data.png]]
 
 ### This is the screenshot of the program's output in MYSQL tables
-[[https://github.com/gshkr123/Python_Task/blob/master/Documentation/MySQL_DB_Output.png]
+[[https://github.com/gshkr123/Python_Task/blob/master/Documentation/MySQL_DB_Output.png]]
